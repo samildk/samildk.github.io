@@ -64,7 +64,7 @@ h1.w3-jumbo{font-size:clamp(38px,8vw,64px)!important}
 .btn.book{background:var(--accent);border-color:var(--accent);color:#fff}
 main section.booking{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--accent);padding:12px 24px}
 .booking h2{margin:4px 0}.booking p{margin:0}
-body header.art{background:#fff;text-align:center;padding:40px 16px 0}
+body header.art{background:#fff;text-align:center;padding:24px 16px 8px}
 body header.art img{display:block;width:100%;max-width:960px;margin:8px auto 0}
 .shows figure{margin:0 auto 28px;max-width:900px;text-align:center}.shows img{display:block;width:100%;height:auto;border-radius:12px}
 .shows figcaption{padding:8px;color:var(--soft);font-size:14px}
