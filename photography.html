@@ -1,15 +1,16 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <title>Photography - Samira Aslani</title>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="icon" type="image/png" href="/favicon.png" sizes="32x32">
-  <style>
+<title>Photography - Samira Aslani</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://www.w3schools.com/w3css/4/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Lato" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link href="/favicon.png" rel="icon" sizes="32x32" type="image/png"/>
+<style>
 :where(img){height:auto}
 body,h1,h2,h3,h4,h5,h6 {font-family: "Lato", sans-serif}
 .w3-bar,h1,button {font-family: "Montserrat", sans-serif}
@@ -70,760 +71,642 @@ section h2 {
 }
 
 </style>
-</head>
-<body>
-
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="site.css" rel="stylesheet"/></head>
+<body class="keep">
 <!-- Navbar -->
-<div class="w3-top">
-  <div class="w3-bar w3-grey w3-card w3-left-align w3-large">
-    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-padding-large w3-hover-white w3-large w3-grey" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
-    <a href="https://samildk.github.io/" class="w3-bar-item w3-button w3-padding-large w3-hover-white">Home</a>
-    <a href="cv.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">CV</a>
-    <a href="https://github.com/samildk" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">GitHub</a>
-    <a href="photography.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-white">Photography</a>
-    <a href="Research.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Research</a>
-    <a href="Programming.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Programming</a>
-    <a href="Teaching.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Teaching &amp; Outreach</a>
-    <a href="Hobbies.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Beyond Work</a>
-  </div>
-
-  <!-- Navbar on small screens -->
-  <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-large">
-    <a href="cv.html" class="w3-bar-item w3-button w3-padding-large">CV</a>
-    <a href="https://github.com/samildk" class="w3-bar-item w3-button w3-padding-large">GitHub</a>
-    <a href="photography.html" class="w3-bar-item w3-button w3-padding-large">Photography</a>
-    <a href="Research.html" class="w3-bar-item w3-button w3-padding-large">Research</a>
-    <a href="Programming.html" class="w3-bar-item w3-button w3-padding-large">Programming</a>
-    <a href="Teaching.html" class="w3-bar-item w3-button w3-padding-large">Teaching &amp; Outreach</a>
-    <a href="Hobbies.html" class="w3-bar-item w3-button w3-padding-large">Beyond Work</a>
-  </div>
-</div>
-
+<nav class="site-nav"><a class="brand" href="index.html">Samira Aslani</a><button aria-label="Menu" class="menu" onclick="this.parentNode.classList.toggle('open')">☰</button><div class="links"><a href="index.html">Home</a><a href="Research.html">Research</a><a href="Programming.html">Projects</a><a href="Teaching.html">Teaching</a><a href="about.html">About</a><a class="on" href="photography.html">Photography</a><a href="Hobbies.html">Beyond Work</a><a href="contact.html">Contact</a><a class="cv" href="cv.html">CV</a></div></nav>
 <header class="hero">
-  <h1 class="w3-margin w3-jumbo" style="color: white; text-shadow: 0 1px 10px rgba(0,0,0,0.75), 0 0 40px rgba(0,0,0,0.4);">Photography</h1>
+<h1 class="w3-margin w3-jumbo" style="color: white; text-shadow: 0 1px 10px rgba(0,0,0,0.75), 0 0 40px rgba(0,0,0,0.4);">Photography</h1>
 </header>
-
 <section>
-  <h2>Street Photography</h2>
-  <div class="masonry">
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/s1.webp" alt="Street 1">
-      <figcaption>Street scene</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/s2.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/s4.webp" alt="Street 3">
-      <figcaption>Urban moment</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/s5.webp" alt="Street 1">
-      <figcaption>Street scene</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/s6.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="image/street/street1.webp" alt="Street 1">
-      <figcaption>Street scene</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/street/street2.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="image/street/street3.webp" alt="Street 3">
-      <figcaption>Urban moment</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/street/street8.webp" alt="Street 1">
-      <figcaption>Street scene</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="image/street/street18.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-        <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/street/street12.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="864" height="1080" src="image/street/street7.webp" alt="Street 3">
-      <figcaption>Urban moment</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="image/street/street17.webp" alt="Street 1">
-      <figcaption>Street scene</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/street/street16.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-   <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/street/street10.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="image/street/street9.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/street/street5.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="image/street/street6.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="image/street/street14.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="image/street/street13.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="image/street/street15.webp" alt="Street 2">
-      <figcaption>City life</figcaption>
-    </figure>
-
-
-
-  </div>
+<h2>Street Photography</h2>
+<div class="masonry">
+<figure class="masonry-item">
+<img alt="Street 1" decoding="async" height="800" loading="lazy" src="image/s1.webp" width="1200"/>
+<figcaption>Street scene</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="800" loading="lazy" src="image/s2.webp" width="1200"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 3" decoding="async" height="800" loading="lazy" src="image/s4.webp" width="1200"/>
+<figcaption>Urban moment</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 1" decoding="async" height="800" loading="lazy" src="image/s5.webp" width="1200"/>
+<figcaption>Street scene</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="800" loading="lazy" src="image/s6.webp" width="1200"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 1" decoding="async" height="1080" loading="lazy" src="image/street/street1.webp" width="720"/>
+<figcaption>Street scene</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="800" loading="lazy" src="image/street/street2.webp" width="1200"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 3" decoding="async" height="1080" loading="lazy" src="image/street/street3.webp" width="720"/>
+<figcaption>Urban moment</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 1" decoding="async" height="800" loading="lazy" src="image/street/street8.webp" width="1200"/>
+<figcaption>Street scene</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="1080" loading="lazy" src="image/street/street18.webp" width="720"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="800" loading="lazy" src="image/street/street12.webp" width="1200"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 3" decoding="async" height="1080" loading="lazy" src="image/street/street7.webp" width="864"/>
+<figcaption>Urban moment</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 1" decoding="async" height="1080" loading="lazy" src="image/street/street17.webp" width="720"/>
+<figcaption>Street scene</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="800" loading="lazy" src="image/street/street16.webp" width="1200"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="800" loading="lazy" src="image/street/street10.webp" width="1200"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="1080" loading="lazy" src="image/street/street9.webp" width="720"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="800" loading="lazy" src="image/street/street5.webp" width="1200"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="1080" loading="lazy" src="image/street/street6.webp" width="720"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="1080" loading="lazy" src="image/street/street14.webp" width="720"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="800" loading="lazy" src="image/street/street13.webp" width="1200"/>
+<figcaption>City life</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Street 2" decoding="async" height="1080" loading="lazy" src="image/street/street15.webp" width="720"/>
+<figcaption>City life</figcaption>
+</figure>
+</div>
 </section>
-
 <section>
-  <h2>Nature Photography</h2>
-  <div class="masonry">
-      <figure class="masonry-item">
-          <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature1.webp" alt="Nature photo 1">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="822" src="image/nature/nature2.webp" alt="Nature photo 2">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature3.webp" alt="Nature photo 3">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature4.webp" alt="Nature photo 4">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature5.webp" alt="Nature photo 5">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature6.webp" alt="Nature photo 6">
-        <figcaption>Nature</figcaption>
-      </figure>
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature7.webp" alt="Nature photo 7">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature14.webp" alt="Nature photo 8">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature8.webp" alt="Nature photo 9">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/nature/nature9.webp" alt="Nature photo 10">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature12.webp" alt="Nature photo 11">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/nature/nature11.webp" alt="Nature photo 12">
-        <figcaption>Nature</figcaption>
-      </figure>
-
-
-  </div>
+<h2>Nature Photography</h2>
+<div class="masonry">
+<figure class="masonry-item">
+<img alt="Nature photo 1" decoding="async" height="800" loading="lazy" src="image/nature/nature1.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 2" decoding="async" height="822" loading="lazy" src="image/nature/nature2.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 3" decoding="async" height="800" loading="lazy" src="image/nature/nature3.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 4" decoding="async" height="800" loading="lazy" src="image/nature/nature4.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 5" decoding="async" height="800" loading="lazy" src="image/nature/nature5.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 6" decoding="async" height="800" loading="lazy" src="image/nature/nature6.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 7" decoding="async" height="800" loading="lazy" src="image/nature/nature7.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 8" decoding="async" height="800" loading="lazy" src="image/nature/nature14.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 9" decoding="async" height="800" loading="lazy" src="image/nature/nature8.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 10" decoding="async" height="1080" loading="lazy" src="image/nature/nature9.webp" width="720"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 11" decoding="async" height="800" loading="lazy" src="image/nature/nature12.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Nature photo 12" decoding="async" height="800" loading="lazy" src="image/nature/nature11.webp" width="1200"/>
+<figcaption>Nature</figcaption>
+</figure>
+</div>
 </section>
-
 <section>
-  <h2> Night Sky Photography</h2>
-  <div class="masonry">
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/night_sky/sky8.webp" alt="Night sky photo 1">
-        <figcaption>Night sky</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="375" src="image/night_sky/sky4.webp" alt="Night sky photo 2">
-        <figcaption>Night sky</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/night_sky/sky2.webp" alt="Night sky photo 3">
-        <figcaption>Night sky</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/night_sky/sky1.webp" alt="Night sky photo 4">
-        <figcaption>Night sky</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="731" src="image/night_sky/sky5.webp" alt="Night sky photo 5">
-        <figcaption>Night sky</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/night_sky/sky3.webp" alt="Night sky photo 6">
-        <figcaption>Night sky</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/night_sky/sky6.webp" alt="Night sky photo 7">
-        <figcaption>Night sky</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/night_sky/sky7.webp" alt="Night sky photo 8">
-        <figcaption>Night sky</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/night_sky/sky9.webp" alt="Night sky photo 9">
-        <figcaption>Night sky</figcaption>
-      </figure>
-
-
-  </div>
+<h2> Night Sky Photography</h2>
+<div class="masonry">
+<figure class="masonry-item">
+<img alt="Night sky photo 1" decoding="async" height="1080" loading="lazy" src="image/night_sky/sky8.webp" width="720"/>
+<figcaption>Night sky</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Night sky photo 2" decoding="async" height="375" loading="lazy" src="image/night_sky/sky4.webp" width="1200"/>
+<figcaption>Night sky</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Night sky photo 3" decoding="async" height="800" loading="lazy" src="image/night_sky/sky2.webp" width="1200"/>
+<figcaption>Night sky</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Night sky photo 4" decoding="async" height="1080" loading="lazy" src="image/night_sky/sky1.webp" width="720"/>
+<figcaption>Night sky</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Night sky photo 5" decoding="async" height="731" loading="lazy" src="image/night_sky/sky5.webp" width="1200"/>
+<figcaption>Night sky</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Night sky photo 6" decoding="async" height="1080" loading="lazy" src="image/night_sky/sky3.webp" width="720"/>
+<figcaption>Night sky</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Night sky photo 7" decoding="async" height="1080" loading="lazy" src="image/night_sky/sky6.webp" width="720"/>
+<figcaption>Night sky</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Night sky photo 8" decoding="async" height="1080" loading="lazy" src="image/night_sky/sky7.webp" width="720"/>
+<figcaption>Night sky</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Night sky photo 9" decoding="async" height="1080" loading="lazy" src="image/night_sky/sky9.webp" width="720"/>
+<figcaption>Night sky</figcaption>
+</figure>
+</div>
 </section>
-
 <section>
-  <h2>Abstract</h2>
-  <div class="masonry">
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract20.webp" alt="Abstract photo 1">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract21.webp" alt="Abstract photo 2">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract22.webp" alt="Abstract photo 3">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract17.webp" alt="Abstract photo 4">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract19.webp" alt="Abstract photo 5">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract5.webp" alt="Abstract photo 6">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract4.webp" alt="Abstract photo 7">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/abstract/abstract9.webp" alt="Abstract photo 8">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract13.webp" alt="Abstract photo 9">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract11.webp" alt="Abstract photo 10">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/abstract/abstract10.webp" alt="Abstract photo 11">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract12.webp" alt="Abstract photo 12">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="812" src="image/abstract/abstract14.webp" alt="Abstract photo 13">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract15.webp" alt="Abstract photo 14">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract16.webp" alt="Abstract photo 15">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/abstract/abstract1.webp" alt="Abstract photo 16">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract3.webp" alt="Abstract photo 17">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/abstract/abstract2.webp" alt="Abstract photo 18">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract6.webp" alt="Abstract photo 19">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="720" height="1080" src="image/abstract/abstract8.webp" alt="Abstract photo 20">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract24.webp" alt="Abstract photo 21">
-        <figcaption>Abstract</figcaption>
-      </figure>
-
-      <figure class="masonry-item">
-        <img loading="lazy" decoding="async" width="1200" height="800" src="image/abstract/abstract17.webp" alt="Abstract photo 22">
-        <figcaption>Abstract</figcaption>
-      </figure>
-  </div>
+<h2>Abstract</h2>
+<div class="masonry">
+<figure class="masonry-item">
+<img alt="Abstract photo 1" decoding="async" height="800" loading="lazy" src="image/abstract/abstract20.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 2" decoding="async" height="800" loading="lazy" src="image/abstract/abstract21.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 3" decoding="async" height="800" loading="lazy" src="image/abstract/abstract22.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 4" decoding="async" height="800" loading="lazy" src="image/abstract/abstract17.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 5" decoding="async" height="800" loading="lazy" src="image/abstract/abstract19.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 6" decoding="async" height="800" loading="lazy" src="image/abstract/abstract5.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 7" decoding="async" height="800" loading="lazy" src="image/abstract/abstract4.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 8" decoding="async" height="1080" loading="lazy" src="image/abstract/abstract9.webp" width="720"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 9" decoding="async" height="800" loading="lazy" src="image/abstract/abstract13.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 10" decoding="async" height="800" loading="lazy" src="image/abstract/abstract11.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 11" decoding="async" height="1080" loading="lazy" src="image/abstract/abstract10.webp" width="720"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 12" decoding="async" height="800" loading="lazy" src="image/abstract/abstract12.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 13" decoding="async" height="812" loading="lazy" src="image/abstract/abstract14.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 14" decoding="async" height="800" loading="lazy" src="image/abstract/abstract15.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 15" decoding="async" height="800" loading="lazy" src="image/abstract/abstract16.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 16" decoding="async" height="1080" loading="lazy" src="image/abstract/abstract1.webp" width="720"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 17" decoding="async" height="800" loading="lazy" src="image/abstract/abstract3.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 18" decoding="async" height="1080" loading="lazy" src="image/abstract/abstract2.webp" width="720"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 19" decoding="async" height="800" loading="lazy" src="image/abstract/abstract6.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 20" decoding="async" height="1080" loading="lazy" src="image/abstract/abstract8.webp" width="720"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 21" decoding="async" height="800" loading="lazy" src="image/abstract/abstract24.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Abstract photo 22" decoding="async" height="800" loading="lazy" src="image/abstract/abstract17.webp" width="1200"/>
+<figcaption>Abstract</figcaption>
+</figure>
+</div>
 </section>
-
-
 <section>
   <h2>Self Portrait</h2>
   <div class="masonry">
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Selfportrait/self2.webp" alt="Self Portrait 2">
+      <img alt="Self Portrait 2" decoding="async" height="1080" loading="lazy" src="./image/collections/Selfportrait/self2.webp" width="720"/>
       <figcaption>Self Portrait</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Selfportrait/self1.webp" alt="Self Portrait 1">
+      <img alt="Self Portrait 1" decoding="async" height="800" loading="lazy" src="./image/collections/Selfportrait/self1.webp" width="1200"/>
       <figcaption>Self Portrait</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Selfportrait/self3.webp" alt="Self Portrait 3">
+      <img alt="Self Portrait 3" decoding="async" height="1080" loading="lazy" src="./image/collections/Selfportrait/self3.webp" width="720"/>
       <figcaption>Self Portrait</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Selfportrait/self4.webp" alt="Self Portrait 4">
+      <img alt="Self Portrait 4" decoding="async" height="800" loading="lazy" src="./image/collections/Selfportrait/self4.webp" width="1200"/>
       <figcaption>Self Portrait</figcaption>
     </figure>
   </div>
 </section>
-
 <section>
   <h2>Poem Collection: Another Birth | Forough Farokhzad</h2>
   <div class="masonry">
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/project/tavalod2.webp" alt="Tavalod 2">
+      <img alt="Tavalod 2" decoding="async" height="1080" loading="lazy" src="./image/collections/project/tavalod2.webp" width="720"/>
       <figcaption>Tavalod</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/project/tavalod4.webp" alt="Tavalod 4">
+      <img alt="Tavalod 4" decoding="async" height="1080" loading="lazy" src="./image/collections/project/tavalod4.webp" width="720"/>
       <figcaption>Tavalod</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/project/tavalod1.webp" alt="Tavalod 1">
+      <img alt="Tavalod 1" decoding="async" height="1080" loading="lazy" src="./image/collections/project/tavalod1.webp" width="720"/>
       <figcaption>Tavalod</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/project/tavalod6.webp" alt="Tavalod 6">
+      <img alt="Tavalod 6" decoding="async" height="1080" loading="lazy" src="./image/collections/project/tavalod6.webp" width="720"/>
       <figcaption>Tavalod</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/project/tavalod3.webp" alt="Tavalod 3">
+      <img alt="Tavalod 3" decoding="async" height="1080" loading="lazy" src="./image/collections/project/tavalod3.webp" width="720"/>
       <figcaption>Tavalod</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/project/tavalod5.webp" alt="Tavalod 5">
+      <img alt="Tavalod 5" decoding="async" height="1080" loading="lazy" src="./image/collections/project/tavalod5.webp" width="720"/>
       <figcaption>Tavalod</figcaption>
     </figure>
   </div>
 </section>
-
 <section>
   <h2>Leaving and Passing By</h2>
   <div class="masonry">
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/passing/passing9.webp" alt="Passing 9">
+      <img alt="Passing 9" decoding="async" height="800" loading="lazy" src="./image/collections/passing/passing9.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="797" src="./image/collections/passing/passing10.webp" alt="Passing 10">
+      <img alt="Passing 10" decoding="async" height="797" loading="lazy" src="./image/collections/passing/passing10.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/passing/passing3.webp" alt="Passing 3">
+      <img alt="Passing 3" decoding="async" height="800" loading="lazy" src="./image/collections/passing/passing3.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/passing/passing5.webp" alt="Passing 5">
+      <img alt="Passing 5" decoding="async" height="800" loading="lazy" src="./image/collections/passing/passing5.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/passing/passing1.webp" alt="Passing 1">
+      <img alt="Passing 1" decoding="async" height="800" loading="lazy" src="./image/collections/passing/passing1.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/passing/passing8.webp" alt="Passing 8">
+      <img alt="Passing 8" decoding="async" height="800" loading="lazy" src="./image/collections/passing/passing8.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/passing/passing4.webp" alt="Passing 4">
+      <img alt="Passing 4" decoding="async" height="800" loading="lazy" src="./image/collections/passing/passing4.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/passing/passing6.webp" alt="Passing 6">
+      <img alt="Passing 6" decoding="async" height="800" loading="lazy" src="./image/collections/passing/passing6.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/passing/passing7.webp" alt="Passing 7">
+      <img alt="Passing 7" decoding="async" height="800" loading="lazy" src="./image/collections/passing/passing7.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/passing/passing2.webp" alt="Passing 2">
+      <img alt="Passing 2" decoding="async" height="800" loading="lazy" src="./image/collections/passing/passing2.webp" width="1200"/>
       <figcaption>Passing</figcaption>
     </figure>
   </div>
 </section>
-
 <section>
   <h2>Silence</h2>
   <div class="masonry">
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/silence/silence2.webp" alt="Silence 2">
+      <img alt="Silence 2" decoding="async" height="1080" loading="lazy" src="./image/collections/silence/silence2.webp" width="720"/>
       <figcaption>Silence</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/silence/silence1.webp" alt="Silence 1">
+      <img alt="Silence 1" decoding="async" height="800" loading="lazy" src="./image/collections/silence/silence1.webp" width="1200"/>
       <figcaption>Silence</figcaption>
     </figure>
   </div>
 </section>
-
 <section>
   <h2>Dark Side</h2>
   <div class="masonry">
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Dark_Side/green2.webp" alt="Dark Side Green 2">
+      <img alt="Dark Side Green 2" decoding="async" height="800" loading="lazy" src="./image/collections/Dark_Side/green2.webp" width="1200"/>
       <figcaption>Dark Side</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Dark_Side/green1.webp" alt="Dark Side Green 1">
+      <img alt="Dark Side Green 1" decoding="async" height="800" loading="lazy" src="./image/collections/Dark_Side/green1.webp" width="1200"/>
       <figcaption>Dark Side</figcaption>
     </figure>
   </div>
 </section>
-
 <section>
   <h2>Lonely Places</h2>
   <div class="masonry">
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Places/Makan10.webp" alt="Makan 10">
+      <img alt="Makan 10" decoding="async" height="1080" loading="lazy" src="./image/collections/Places/Makan10.webp" width="720"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Places/Makan8.webp" alt="Makan 8">
+      <img alt="Makan 8" decoding="async" height="1080" loading="lazy" src="./image/collections/Places/Makan8.webp" width="720"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Places/Makan16.webp" alt="Makan 16">
+      <img alt="Makan 16" decoding="async" height="1080" loading="lazy" src="./image/collections/Places/Makan16.webp" width="720"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan19.webp" alt="Makan 19">
+      <img alt="Makan 19" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan19.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Places/Makan3.webp" alt="Makan 3">
+      <img alt="Makan 3" decoding="async" height="1080" loading="lazy" src="./image/collections/Places/Makan3.webp" width="720"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan20.webp" alt="Makan 20">
+      <img alt="Makan 20" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan20.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan13.webp" alt="Makan 13">
+      <img alt="Makan 13" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan13.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Places/Makan2.webp" alt="Makan 2">
+      <img alt="Makan 2" decoding="async" height="1080" loading="lazy" src="./image/collections/Places/Makan2.webp" width="720"/>
       <figcaption>Makan</figcaption>
     </figure>
 
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Places/Makan5.webp" alt="Makan 5">
+      <img alt="Makan 5" decoding="async" height="1080" loading="lazy" src="./image/collections/Places/Makan5.webp" width="720"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan21.webp" alt="Makan 21">
+      <img alt="Makan 21" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan21.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan23.webp" alt="Makan 23">
+      <img alt="Makan 23" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan23.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan12.webp" alt="Makan 12">
+      <img alt="Makan 12" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan12.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan6.webp" alt="Makan 6">
+      <img alt="Makan 6" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan6.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan1.webp" alt="Makan 1">
+      <img alt="Makan 1" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan1.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan9.webp" alt="Makan 9">
+      <img alt="Makan 9" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan9.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Places/Makan4.webp" alt="Makan 4">
+      <img alt="Makan 4" decoding="async" height="1080" loading="lazy" src="./image/collections/Places/Makan4.webp" width="720"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan14.webp" alt="Makan 14">
+      <img alt="Makan 14" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan14.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Places/Makan7.webp" alt="Makan 7">
+      <img alt="Makan 7" decoding="async" height="1080" loading="lazy" src="./image/collections/Places/Makan7.webp" width="720"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan22.webp" alt="Makan 22">
+      <img alt="Makan 22" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan22.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan17.webp" alt="Makan 17">
+      <img alt="Makan 17" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan17.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="720" height="1080" src="./image/collections/Places/Makan11.webp" alt="Makan 11">
+      <img alt="Makan 11" decoding="async" height="1080" loading="lazy" src="./image/collections/Places/Makan11.webp" width="720"/>
       <figcaption>Makan</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Places/Makan15.webp" alt="Makan 15">
+      <img alt="Makan 15" decoding="async" height="800" loading="lazy" src="./image/collections/Places/Makan15.webp" width="1200"/>
       <figcaption>Makan</figcaption>
     </figure>
   </div>
 </section>
-
 <section>
   <h2>Breathing Your Smoke </h2>
   <div class="masonry">
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/dodkesh/Chimney1.webp" alt="Chimney 1">
+      <img alt="Chimney 1" decoding="async" height="800" loading="lazy" src="./image/collections/dodkesh/Chimney1.webp" width="1200"/>
       <figcaption>Chimney</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/dodkesh/Chimney3.webp" alt="Chimney 3">
+      <img alt="Chimney 3" decoding="async" height="800" loading="lazy" src="./image/collections/dodkesh/Chimney3.webp" width="1200"/>
       <figcaption>Chimney</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/dodkesh/Chimney8.webp" alt="Chimney 8">
+      <img alt="Chimney 8" decoding="async" height="800" loading="lazy" src="./image/collections/dodkesh/Chimney8.webp" width="1200"/>
       <figcaption>Chimney</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/dodkesh/Chimney6.webp" alt="Chimney 6">
+      <img alt="Chimney 6" decoding="async" height="800" loading="lazy" src="./image/collections/dodkesh/Chimney6.webp" width="1200"/>
       <figcaption>Chimney</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/dodkesh/Chimney2.webp" alt="Chimney 2">
+      <img alt="Chimney 2" decoding="async" height="800" loading="lazy" src="./image/collections/dodkesh/Chimney2.webp" width="1200"/>
       <figcaption>Chimney</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/dodkesh/Chimney5.webp" alt="Chimney 5">
+      <img alt="Chimney 5" decoding="async" height="800" loading="lazy" src="./image/collections/dodkesh/Chimney5.webp" width="1200"/>
       <figcaption>Chimney</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/dodkesh/Chimney4.webp" alt="Chimney 4">
+      <img alt="Chimney 4" decoding="async" height="800" loading="lazy" src="./image/collections/dodkesh/Chimney4.webp" width="1200"/>
       <figcaption>Chimney</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/dodkesh/Chimney7.webp" alt="Chimney 7">
+      <img alt="Chimney 7" decoding="async" height="800" loading="lazy" src="./image/collections/dodkesh/Chimney7.webp" width="1200"/>
       <figcaption>Chimney</figcaption>
     </figure>
   </div>
 </section>
-
 <section>
   <h2>Theater Photography</h2>
   <div class="masonry">
-     <section>
-        <h3>Krapp's Last Tape</h3>
-        <p>One-act by Samuel Beckett </p>
-        <div class="submasonry">
-        <figure class="masonry-item">
-          <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/Krapp6.webp" alt="Theater Krapp 6">
-          <figcaption>Theater</figcaption>
-        </figure>
-        <figure class="masonry-item">
-          <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/Krapp5.webp" alt="Theater Krapp 5">
-          <figcaption>Theater</figcaption>
-        </figure>
-        <figure class="masonry-item">
-            <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/Krapp3.webp" alt="Theater Krapp 3">
-            <figcaption>Theater</figcaption>
-        </figure>
-        <figure class="masonry-item">
-          <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/Krapp1.webp" alt="Theater Krapp 1">
-          <figcaption>Theater</figcaption>
-        </figure>
-            <figure class="masonry-item">
-          <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/Krapp2.webp" alt="Theater Krapp 2">
-          <figcaption>Theater</figcaption>
-        </figure>
-
-        <figure class="masonry-item">
-          <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/Krapp4.webp" alt="Theater Krapp 4">
-          <figcaption>Theater</figcaption>
-        </figure>
-        </div>
+<section>
+<h3>Krapp's Last Tape</h3>
+<p>One-act by Samuel Beckett </p>
+<div class="submasonry">
+<figure class="masonry-item">
+<img alt="Theater Krapp 6" decoding="async" height="800" loading="lazy" src="./image/collections/theater/Krapp6.webp" width="1200"/>
+<figcaption>Theater</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Theater Krapp 5" decoding="async" height="800" loading="lazy" src="./image/collections/theater/Krapp5.webp" width="1200"/>
+<figcaption>Theater</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Theater Krapp 3" decoding="async" height="800" loading="lazy" src="./image/collections/theater/Krapp3.webp" width="1200"/>
+<figcaption>Theater</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Theater Krapp 1" decoding="async" height="800" loading="lazy" src="./image/collections/theater/Krapp1.webp" width="1200"/>
+<figcaption>Theater</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Theater Krapp 2" decoding="async" height="800" loading="lazy" src="./image/collections/theater/Krapp2.webp" width="1200"/>
+<figcaption>Theater</figcaption>
+</figure>
+<figure class="masonry-item">
+<img alt="Theater Krapp 4" decoding="async" height="800" loading="lazy" src="./image/collections/theater/Krapp4.webp" width="1200"/>
+<figcaption>Theater</figcaption>
+</figure>
+</div>
     </section>
-
-    <section>
+<section>
     <h3>International Theater Festival</h3>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/theater3.webp" alt="Theater 3">
+      <img alt="Theater 3" decoding="async" height="800" loading="lazy" src="./image/collections/theater/theater3.webp" width="1200"/>
       <figcaption>Theater</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/theater4.webp" alt="Theater 4">
+      <img alt="Theater 4" decoding="async" height="800" loading="lazy" src="./image/collections/theater/theater4.webp" width="1200"/>
       <figcaption>Theater</figcaption>
     </figure>
 
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/theater2.webp" alt="Theater 2">
+      <img alt="Theater 2" decoding="async" height="800" loading="lazy" src="./image/collections/theater/theater2.webp" width="1200"/>
       <figcaption>Theater</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/theater5.webp" alt="Theater 5">
+      <img alt="Theater 5" decoding="async" height="800" loading="lazy" src="./image/collections/theater/theater5.webp" width="1200"/>
       <figcaption>Theater</figcaption>
     </figure>
 
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/theater1.webp" alt="Theater 1">
+      <img alt="Theater 1" decoding="async" height="800" loading="lazy" src="./image/collections/theater/theater1.webp" width="1200"/>
       <figcaption>Theater</figcaption>
     </figure>
-    </section>
-
-    <section>
+</section>
+<section>
     <h3>The Art of Dying</h3>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/ArtofDeath3.webp" alt="Art of Death 3">
+      <img alt="Art of Death 3" decoding="async" height="800" loading="lazy" src="./image/collections/theater/ArtofDeath3.webp" width="1200"/>
       <figcaption>Theater</figcaption>
     </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/ArtofDeath1.webp" alt="Art of Death 1">
+<figure class="masonry-item">
+      <img alt="Art of Death 1" decoding="async" height="800" loading="lazy" src="./image/collections/theater/ArtofDeath1.webp" width="1200"/>
       <figcaption>Theater</figcaption>
     </figure>
-
-    <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/theater/ArtofDeath2.webp" alt="Art of Death 2">
+<figure class="masonry-item">
+      <img alt="Art of Death 2" decoding="async" height="800" loading="lazy" src="./image/collections/theater/ArtofDeath2.webp" width="1200"/>
       <figcaption>Theater</figcaption>
     </figure>
     </section>
   </div>
 </section>
-
 <section>
   <h2>Bounded Power</h2>
   <div class="masonry">
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="838" src="./image/collections/Bounded_power/power3.webp" alt="Bounded Power 3">
+      <img alt="Bounded Power 3" decoding="async" height="838" loading="lazy" src="./image/collections/Bounded_power/power3.webp" width="1200"/>
       <figcaption>Bounded Power</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="800" src="./image/collections/Bounded_power/power2.webp" alt="Bounded Power 2">
+      <img alt="Bounded Power 2" decoding="async" height="800" loading="lazy" src="./image/collections/Bounded_power/power2.webp" width="1200"/>
       <figcaption>Bounded Power</figcaption>
     </figure>
     <figure class="masonry-item">
-      <img loading="lazy" decoding="async" width="1200" height="774" src="./image/collections/Bounded_power/power1.webp" alt="Bounded Power 1">
+      <img alt="Bounded Power 1" decoding="async" height="774" loading="lazy" src="./image/collections/Bounded_power/power1.webp" width="1200"/>
       <figcaption>Bounded Power</figcaption>
     </figure>
   </div>
 </section>
-
 <div class="w3-container w3-black w3-center w3-opacity w3-padding-64">
-  <h1 class="w3-margin w3-xlarge">“Photographs alter our notions of what is worth looking at and what we have a right to observe”</h1>
+<h1 class="w3-margin w3-xlarge">“Photographs alter our notions of what is worth looking at and what we have a right to observe”</h1>
 </div>
-
-
-
-
-
 <footer class="w3-container w3-padding-64 w3-center w3-opacity">
-  <div class="w3-xlarge w3-padding-32">
-    <a href="https://www.linkedin.com/in/samira-aslani/"><i class="fa fa-linkedin w3-hover-opacity"></i></a>
-    <h6><a href="mailto:samiraaslani1998@gmail.com">Email Me</a></h6>
-  </div>
+<div class="w3-xlarge w3-padding-32">
+<a href="https://www.linkedin.com/in/samira-aslani/"><i class="fa fa-linkedin w3-hover-opacity"></i></a>
+<h6><a href="mailto:samiraaslani1998@gmail.com">Email Me</a></h6>
+</div>
 </footer>
-
 <script>
 function myFunction() {
   var x = document.getElementById("navDemo");
@@ -834,13 +717,5 @@ function myFunction() {
   }
 }
 </script>
-
 </body>
 </html>
-
-
-
-
-
-
-

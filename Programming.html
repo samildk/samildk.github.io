@@ -1,600 +1,278 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <title>Programming - Samira Aslani</title>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="icon" type="image/png" href="/favicon.png" sizes="32x32">
-  <style>
-:where(img){height:auto}
-body,h1,h2,h3,h4,h5,h6 {font-family: "Lato", sans-serif}
-.w3-bar,h1,button {font-family: "Montserrat", sans-serif}
-
-.masonry {
-  columns: 3 400px;
-  column-gap: 0.3rem;
-}
-.masonry-item {
-  position: relative;
-  break-inside: avoid;
-  margin-bottom: 1rem;
-}
-.masonry-item img {
-  width: 100%;
-  display: block;
-  border-radius: 0px;
-}
-     
-.masonry-item figcaption {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  padding: 0.5rem;
-  font-size: 0.85rem;
-  color: #fff;
-  background: rgba(0,0,0,0.6);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-.masonry-item:hover figcaption {
-  opacity: 1;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-section {
-  
-  margin: 2rem auto;
-  max-width: 1500px;
-  padding: 0 1rem;
-  scroll-margin-top: 100px;
-}
-
-section h2 {
-  margin-bottom: 1rem;
-  text-align: left;
-}
-</style>
-</head>
-<body>
-
-<!-- Navbar -->
-<div class="w3-top">
-  <div class="w3-bar w3-grey w3-card w3-left-align w3-large">
-    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-padding-large w3-hover-white w3-large w3-grey" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
-    <a href="https://samildk.github.io/" class="w3-bar-item w3-button w3-padding-large w3-hover-white">Home</a>
-    <a href="cv.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">CV</a>
-    <a href="https://github.com/samildk" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">GitHub</a>
-    <a href="photography.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Photography</a>
-    <a href="Research.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Research</a>
-    <a href="Programming.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-white">Programming</a>
-    <a href="Teaching.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Teaching &amp; Outreach</a>
-    <a href="Hobbies.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Beyond Work</a>
-  </div>
-
-  <!-- Navbar on small screens -->
-  <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-large">
-    <a href="cv.html" class="w3-bar-item w3-button w3-padding-large">CV</a>
-    <a href="https://github.com/samildk" class="w3-bar-item w3-button w3-padding-large">GitHub</a>
-    <a href="photography.html" class="w3-bar-item w3-button w3-padding-large">Photography</a>
-    <a href="Research.html" class="w3-bar-item w3-button w3-padding-large">Research</a>
-    <a href="Programming.html" class="w3-bar-item w3-button w3-padding-large">Programming</a>
-    <a href="Teaching.html" class="w3-bar-item w3-button w3-padding-large">Teaching &amp; Outreach</a>
-    <a href="Hobbies.html" class="w3-bar-item w3-button w3-padding-large">Beyond Work</a>
-  </div>
-</div>
-<header class="w3-container w3-center" style="padding:128px 16px; background-image: url('image/web.jpg')">
-  <h1 class="w3-margin w3-jumbo" style="color: white;">Programming</h1>
-  
-  <p class="w3-xlarge" style="color: white;">Samira Aslani - Data Scientist & AI Engineer</p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects - Samira Aslani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="site.css"></head>
+<body><nav class="site-nav"><a class="brand" href="index.html">Samira Aslani</a><button class="menu" aria-label="Menu" onclick="this.parentNode.classList.toggle('open')">&#9776;</button><div class="links"><a href="index.html">Home</a><a href="Research.html">Research</a><a href="Programming.html" class=on>Projects</a><a href="Teaching.html">Teaching</a><a href="about.html">About</a><a href="photography.html">Photography</a><a href="Hobbies.html">Beyond Work</a><a href="contact.html">Contact</a><a class="cv" href="cv.html">CV</a></div></nav>
+<header data-keep class="w3-container w3-center" style="padding:128px 16px; background-image: url('image/web.jpg')">
+<h1 class="w3-margin w3-jumbo" style="color: white;">Projects</h1>
+<p class="w3-xlarge" style="color: white;">Samira Aslani - Data Scientist &amp; AI Engineer</p>
 </header>
-
-
-<section>
-  <h2>Welcome to My Programming Portfolio</h2>
-  <p>Here, you'll find a selection of projects that demonstrate my expertise in Data Science, AI, automation, and real-time data systems.
+<main><h2>Welcome to My Programming Portfolio</h2><p class="lead">Here, you'll find a selection of projects that demonstrate my expertise in Data Science, AI, automation, and real-time data systems.
     I specialize in building intelligent systems and automation pipelines that solve real-world problems.</p>
-</section>
-
-
-
-<section>
-  <h2>Featured Projects</h2>
-
-  <div class="masonry">
-    <!-- Project 1 -->
-    <div class="masonry-item">
-      <figure>
-        <a href="#project1-details">
-          <img loading="lazy" decoding="async" width="1600" height="900" src="image/project1.webp" alt="Project 1 Image">
-        </a>
-
-        <figcaption>
-          <h3>Data Analysis & Customer Segmentation for E-commerce</h3>
-          <p>Click image to view full project details.</p>
-          <p><strong>Tech Used:</strong> Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, SciPy</p>
-          <a href="https://github.com/samildk/Exploratory-Data-Analysis-of-Online-Retail">View on GitHub</a>
-        </figcaption>
-      </figure>
-    </div>
-
-    <!-- Project 2 -->
-    <div class="masonry-item">
-      <figure>
-        <a href="#project2-details">
-          <img loading="lazy" decoding="async" width="1600" height="900" src="image/finetune.webp" alt="Project 2 Image">
-        </a>
-        
-        <figcaption>
-          <h3>Fine-Tuning Qwen2.5-VL for Multimodal Image Similarity Reasoning</h3>
-          <p>Two-Image Multimodal Training | Label Correction Logic</p>
-          <p><strong>Tech Used:</strong> Qwen2.5-VL, Hugging Face Transformers, PEFT, LoRA </p>
-      
-        </figcaption>
-      </figure>
-    </div>
-    <!-- Project 3 -->
-
-    <div class="masonry-item">
-      <figure>
-        <a href="#project3-details">
-          <img loading="lazy" decoding="async" width="1600" height="900" src="image/teazer.webp" alt="Project 3 Image">
-        </a>
-        
-        <figcaption>
-          <h3>Automated Video Keyframe Extraction and Multimodal Tizer Categorization</h3>
-       
-          <p><strong>Tech Used:</strong> FFmpeg |  multiprocessing | SQLAlchemy(ORM) | PostgreSQL | Soft histogram smoothing | Bhattacharyya distance | entropy calculation </p>
-      
-        </figcaption>
-      </figure>
-    </div>
-
-    <!-- Project 4 -->
-
-    <div class="masonry-item">
-      <figure>
-        <a href="#project4-details">
-          <img loading="lazy" decoding="async" width="1600" height="900" src="image/Arm.webp" alt="Project 4 Image">
-        </a>
-        
-        <figcaption>
-          <h3>End-to-End Automated Multimedia Ad Clustering System</h3>
-       
-          <p><strong>Tech Used:</strong> Agglomerative Clustering | PCA | ResNet | Color vector (Innovative Feature for color palette) </p>
-      
-        </figcaption>
-      </figure>
-    </div>
-
-       <!-- Project 5 -->
-
-    <div class="masonry-item">
-      <figure>
-        <a href="#project5-details">
-          <img loading="lazy" decoding="async" width="1600" height="900" src="image/color.webp" alt="Project 5 Image">
-        </a>
-        
-        <figcaption>
-          <h3>Advanced Image Clustering & Sub-Clustering System</h3>
-       
-          <p><strong>Tech Used:</strong> AI Verification Agent via Flask API  |  Relational Database | Milvus (Vector Database & Similarity Search) | OpenCV & FFmpeg (Computer Vision & Video Processing) </p>
-      
-        </figcaption>
-      </figure>
-    </div>
-
-    <!-- Project 6 -->
-
-    <div class="masonry-item">
-      <figure>
-        <a href="#project6-details">
-          <img loading="lazy" decoding="async" width="1600" height="900" src="image/apps.webp" alt="Project 6 Image">
-        </a>
-        
-        <figcaption>
-          <h3>Human-in-the-Loop Pair Verification System </h3>
-       
-          <p><strong>Tech Used:</strong> Flask API</p>
-      
-        </figcaption>
-      </figure>
-    </div>
-    
-    <!-- Project 7 -->
-
-    <div class="masonry-item">
-      <figure>
-        <a href="#project7-details">
-          <img loading="lazy" decoding="async" width="1535" height="1024" src="image/Alia.webp" alt="Project 7 Image">
-        </a>
-
-        <figcaption>
-          <h3>Multi-Agent Engagement & Content Pipeline Portal</h3>
-
-          <p><strong>Tech Used:</strong> Django | PostgreSQL | FastAPI | LangChain | GPT-4o-mini | Docker</p>
-
-        </figcaption>
-      </figure>
-    </div>
-
-    <!-- More projects can be added similarly -->
-  </div>
-</section>
-
-
-
-  <section id ="project7-details">
-
-  <h2>Multi-Agent Engagement & Content Pipeline Portal</h2>
-  <img loading="lazy" decoding="async" width="1535" height="1024" src="image/Alia.webp" alt="Multi-Agent Engagement & Content Pipeline Portal" style="width:100%; max-width:900px; margin-bottom:20px;">
-
-  <p>
+<div class="filters"><button class="on" data-f="all">All projects</button><button data-f="llm">LLM &amp; agents</button><button data-f="cv">Computer vision</button><button data-f="ds">Data science</button></div>
+<h2>Featured Projects</h2><div class="grid two"><article class="project" data-cat="llm" id="project7-details"><a href="#project7-details"><img alt="Multi-Agent Engagement &amp; Content Pipeline Portal" decoding="async" height="1024" loading="lazy" src="image/Alia.webp" style="width:100%; max-width:900px; margin-bottom:20px;" width="1535"/></a><div class="pad"><span class="badge talk">LLM & agents</span><h3>Multi-Agent Engagement & Content Pipeline Portal</h3><p><strong>Tech Used:</strong> Django | PostgreSQL | FastAPI | LangChain | GPT-4o-mini | Docker</p><details><summary>Full description</summary><p>
     Developed a full-stack <strong>Django + PostgreSQL</strong> engagement portal integrated with a <strong>six-stage AI content pipeline</strong> that converts raw strategic briefs into finished, brand-consistent Persian content. Combined OTP-based authentication, assignment tracking, and event logging with a modular multi-agent architecture built on FastAPI and LangChain.
   </p>
-
-  <h3>Agent Pipeline Overview</h3>
-  <ul>
-    <li><strong>Strategic Input Interpreter:</strong> Reads raw Persian/English briefs, extracts core intent, driving forces, tensions, and constraints, and flags missing information for clarification.</li>
-    <li><strong>Narrative Strategist:</strong> Builds the master narrative, story angle, and primary/secondary messaging from the interpreted brief.</li>
-    <li><strong>Audience Mapper:</strong> Defines primary and secondary audiences, tone guidance, and communication mode.</li>
-    <li><strong>Content Planner:</strong> Breaks the narrative into a content plan matrix of 3-5 content units, each with role, format, and priority.</li>
-    <li><strong>Brand Guardian:</strong> Applies brand tone, colors, and do/don't rules to each content unit.</li>
-    <li><strong>Content Generator:</strong> Produces two Persian draft alternatives per unit, then a polished final version after admin review.</li>
-  </ul>
-
-  <h3>Technical Highlights</h3>
-  <ul>
-    <li>Django 5 + PostgreSQL backend with custom OTP authentication (SHA256-hashed, 5-minute expiry, attempt limiting).</li>
-    <li>Six independent FastAPI + LangChain (GPT-4o-mini) microservices, one per pipeline stage, each with its own set of chained prompt skills.</li>
-    <li>Structured JSON handoff between stages, with a clarification loop that lets the pipeline pause and ask the user for missing fields instead of failing silently.</li>
-    <li>A workflow execution model tracks every pipeline run (status, input/output JSON, timestamps) for full auditability.</li>
-    <li>Docker/docker-compose environment isolation, with separate Python virtual environments for the web app and the agent services.</li>
-  </ul>
-
-  <h3>Impact & Use Case</h3>
-  <ul>
-    <li>Automates the full path from a rough strategic brief to ready-to-publish, brand-consistent Persian content.</li>
-    <li>Removes manual handoffs between strategy, narrative, audience, planning, and brand review — one pipeline run replaces several rounds of back-and-forth.</li>
-    <li>Human-in-the-loop review at the final generation step keeps quality control without giving up automation earlier in the pipeline.</li>
-    <li>Built as an extensible portal: new stages, assignment types, and reporting views can be added without restructuring the core data model.</li>
-  </ul>
-
-  <p style="font-size:0.9em; color:gray; margin-top:15px;">
-    <em>Note: This is a personal project built independently to explore Django and agentic AI system design.</em>
-  </p>
-</section>
-
-  <section id ="project6-details" >
-
-  <h2>Human-in-the-Loop Pair Verification System</h2>
-  <img loading="lazy" decoding="async" width="1600" height="900" src="image/apps.webp" alt="Human-in-the-Loop Pair Verification Workflow" style="width:100%; max-width:900px; margin-bottom:20px;">
-
-  <p>
+<h3>Agent Pipeline Overview</h3>
+<ul>
+<li><strong>Strategic Input Interpreter:</strong> Reads raw Persian/English briefs, extracts core intent, driving forces, tensions, and constraints, and flags missing information for clarification.</li>
+<li><strong>Narrative Strategist:</strong> Builds the master narrative, story angle, and primary/secondary messaging from the interpreted brief.</li>
+<li><strong>Audience Mapper:</strong> Defines primary and secondary audiences, tone guidance, and communication mode.</li>
+<li><strong>Content Planner:</strong> Breaks the narrative into a content plan matrix of 3-5 content units, each with role, format, and priority.</li>
+<li><strong>Brand Guardian:</strong> Applies brand tone, colors, and do/don't rules to each content unit.</li>
+<li><strong>Content Generator:</strong> Produces two Persian draft alternatives per unit, then a polished final version after admin review.</li>
+</ul>
+<h3>Technical Highlights</h3>
+<ul>
+<li>Django 5 + PostgreSQL backend with custom OTP authentication (SHA256-hashed, 5-minute expiry, attempt limiting).</li>
+<li>Six independent FastAPI + LangChain (GPT-4o-mini) microservices, one per pipeline stage, each with its own set of chained prompt skills.</li>
+<li>Structured JSON handoff between stages, with a clarification loop that lets the pipeline pause and ask the user for missing fields instead of failing silently.</li>
+<li>A workflow execution model tracks every pipeline run (status, input/output JSON, timestamps) for full auditability.</li>
+<li>Docker/docker-compose environment isolation, with separate Python virtual environments for the web app and the agent services.</li>
+</ul>
+<h3>Impact &amp; Use Case</h3>
+<ul>
+<li>Automates the full path from a rough strategic brief to ready-to-publish, brand-consistent Persian content.</li>
+<li>Removes manual handoffs between strategy, narrative, audience, planning, and brand review — one pipeline run replaces several rounds of back-and-forth.</li>
+<li>Human-in-the-loop review at the final generation step keeps quality control without giving up automation earlier in the pipeline.</li>
+<li>Built as an extensible portal: new stages, assignment types, and reporting views can be added without restructuring the core data model.</li>
+</ul>
+<p style="font-size:0.9em; color:gray; margin-top:15px;">
+<em>Note: This is a personal project built independently to explore Django and agentic AI system design.</em>
+</p></details></div></article><article class="project" data-cat="cv" id="project6-details"><a href="#project6-details"><img alt="Human-in-the-Loop Pair Verification Workflow" decoding="async" height="900" loading="lazy" src="image/apps.webp" style="width:100%; max-width:900px; margin-bottom:20px;" width="1600"/></a><div class="pad"><span class="badge talk">Computer vision</span><h3>Human-in-the-Loop Pair Verification System</h3><p><strong>Tech Used:</strong> Flask API</p><details><summary>Full description</summary><p>
     Developed a <strong>human-in-the-loop system</strong> to verify the similarity of image pairs where the AI gave uncertain or false results after Milvus clustering. 
     This ensures <strong>100% accuracy</strong> in cluster assignments for visually similar or dissimilar images.
   </p>
-
-  <h3>Workflow Overview</h3>
-  <ul>
-    <li><strong>Flagging AI-Uncertain Pairs:</strong> Identify pairs of images where AI predictions are unreliable.</li>
-    <li><strong>Human Verification Interface:</strong> Present side-by-side comparison for human operators to mark same or different.</li>
-    <li><strong>Final Correction:</strong> Human decision overrides AI result and ensures cluster consistency.</li>
-    <li><strong>Database Update:</strong> Update database with verified results and adjust cluster assignments accordingly.</li>
-  </ul>
-
-  <h3>Technical Highlights</h3>
-  <ul>
-    <li>Human-in-the-loop verification for AI-ambiguous image pairs.</li>
-    <li>Post-clustering review to fix false positives or uncertain similarity results.</li>
-    <li>Flask-based web interface for fast, intuitive human review.</li>
-    <li>Database integration ensures consistency and reliability of clusters.</li>
-    <li>Scalable pipeline supporting large-scale flagged pairs efficiently.</li>
-  </ul>
-
-  <p style="font-size:0.9em; color:gray; margin-top:15px;">
-    <em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
+<h3>Workflow Overview</h3>
+<ul>
+<li><strong>Flagging AI-Uncertain Pairs:</strong> Identify pairs of images where AI predictions are unreliable.</li>
+<li><strong>Human Verification Interface:</strong> Present side-by-side comparison for human operators to mark same or different.</li>
+<li><strong>Final Correction:</strong> Human decision overrides AI result and ensures cluster consistency.</li>
+<li><strong>Database Update:</strong> Update database with verified results and adjust cluster assignments accordingly.</li>
+</ul>
+<h3>Technical Highlights</h3>
+<ul>
+<li>Human-in-the-loop verification for AI-ambiguous image pairs.</li>
+<li>Post-clustering review to fix false positives or uncertain similarity results.</li>
+<li>Flask-based web interface for fast, intuitive human review.</li>
+<li>Database integration ensures consistency and reliability of clusters.</li>
+<li>Scalable pipeline supporting large-scale flagged pairs efficiently.</li>
+</ul>
+<p style="font-size:0.9em; color:gray; margin-top:15px;">
+<em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
     Diagrams and descriptions reflect my contributions.</em>
-  </p>
-</section> 
-
-  
-  <section id ="project5-details">
-
-  <h2>Advanced Image Clustering & Sub-Clustering System</h2>
-  <img loading="lazy" decoding="async" width="1600" height="900" src="image/color.webp" alt="Image Clustering & Sub-Clustering Workflow" style="width:100%; max-width:900px; margin-bottom:20px;">
-  <p>
+</p></details></div></article><article class="project" data-cat="cv" id="project5-details"><a href="#project5-details"><img alt="Image Clustering &amp; Sub-Clustering Workflow" decoding="async" height="900" loading="lazy" src="image/color.webp" style="width:100%; max-width:900px; margin-bottom:20px;" width="1600"/></a><div class="pad"><span class="badge talk">Computer vision</span><h3>Advanced Image Clustering & Sub-Clustering System</h3><p><strong>Tech Used:</strong> AI Verification Agent via Flask API  |  Relational Database | Milvus (Vector Database &amp; Similarity Search) | OpenCV &amp; FFmpeg (Computer Vision &amp; Video Processing) </p><details><summary>Full description</summary><p>
     Developed an <strong>end-to-end pipeline</strong> for clustering single-image ads and short videos, combining deep feature extraction, PCA-based dimensionality reduction, and Agglomerative Clustering for main clusters. 
     Introduced a <strong>novel color vector method</strong> for fine-grained sub-clustering, enabling highly precise visual grouping.
   </p>
-
-  <h3>Pipeline Overview</h3>
-  <ul>
-    <li><strong>Image Ingestion & Preprocessing:</strong> Reads incoming images, crops, resizes, and normalizes them for consistent analysis.</li>
-    <li><strong>Database & Folder Storage:</strong> Saves images and metadata to PostgreSQL and structured folders.</li>
-    <li><strong>Main Clustering:</strong> ResNet50 feature extraction, PCA scaling, and Agglomerative Clustering to group images by deep visual features.</li>
-    <li><strong>Sub-Clustering with Color Vector:</strong> Self-designed HSV-based color distribution vectors enable fine-grained grouping within main clusters.</li>
-    <li><strong>Final Organization:</strong> Stores clusters and sub-clusters in organized folders for efficient browsing and use.</li>
-  </ul>
-
-  <h3>Technical Highlights</h3>
-  <ul>
-    <li>Modular Python code structure for ingestion, preprocessing, clustering, and sub-clustering.</li>
-    <li>Deep feature extraction with ResNet50 and PCA for main clustering.</li>
-    <li>Innovative color vector sub-clustering for high-precision visual grouping.</li>
-    <li>PostgreSQL database integration and hierarchical folder storage.</li>
-    <li>Scalable pipeline capable of handling large image datasets efficiently.</li>
-  </ul>
-
-  <h3>Impact & Use Case</h3>
-  <ul>
-    <li>Automates clustering and fine-grained organization of single-image ads and short videos.</li>
-    <li>Enables precise visual grouping using a combination of deep features and color vectors.</li>
-    <li>Provides hierarchical, browsable folder structure for easy access and analysis.</li>
-    <li>Supports large-scale multimedia datasets with modular, maintainable Python code.</li>
-  </ul>
-
-  <p style="font-size:0.9em; color:gray; margin-top:15px;">
-    <em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
+<h3>Pipeline Overview</h3>
+<ul>
+<li><strong>Image Ingestion &amp; Preprocessing:</strong> Reads incoming images, crops, resizes, and normalizes them for consistent analysis.</li>
+<li><strong>Database &amp; Folder Storage:</strong> Saves images and metadata to PostgreSQL and structured folders.</li>
+<li><strong>Main Clustering:</strong> ResNet50 feature extraction, PCA scaling, and Agglomerative Clustering to group images by deep visual features.</li>
+<li><strong>Sub-Clustering with Color Vector:</strong> Self-designed HSV-based color distribution vectors enable fine-grained grouping within main clusters.</li>
+<li><strong>Final Organization:</strong> Stores clusters and sub-clusters in organized folders for efficient browsing and use.</li>
+</ul>
+<h3>Technical Highlights</h3>
+<ul>
+<li>Modular Python code structure for ingestion, preprocessing, clustering, and sub-clustering.</li>
+<li>Deep feature extraction with ResNet50 and PCA for main clustering.</li>
+<li>Innovative color vector sub-clustering for high-precision visual grouping.</li>
+<li>PostgreSQL database integration and hierarchical folder storage.</li>
+<li>Scalable pipeline capable of handling large image datasets efficiently.</li>
+</ul>
+<h3>Impact &amp; Use Case</h3>
+<ul>
+<li>Automates clustering and fine-grained organization of single-image ads and short videos.</li>
+<li>Enables precise visual grouping using a combination of deep features and color vectors.</li>
+<li>Provides hierarchical, browsable folder structure for easy access and analysis.</li>
+<li>Supports large-scale multimedia datasets with modular, maintainable Python code.</li>
+</ul>
+<p style="font-size:0.9em; color:gray; margin-top:15px;">
+<em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
     Diagrams and descriptions reflect my contributions.</em>
-  </p>
-</section>
-
-  <section  id ="project4-details" >
-  
-
-  <h2>End-to-End Automated Multimedia Ad Clustering System</h2>
-  <img loading="lazy" decoding="async" width="1600" height="900" src="image/Arm.webp" alt="Automated Multimedia Clustering Workflow" style="width:100%; max-width:900px; margin-bottom:20px;">
-  <p>
+</p></details></div></article><article class="project" data-cat="cv" id="project4-details"><a href="#project4-details"><img alt="Automated Multimedia Clustering Workflow" decoding="async" height="900" loading="lazy" src="image/Arm.webp" style="width:100%; max-width:900px; margin-bottom:20px;" width="1600"/></a><div class="pad"><span class="badge talk">Computer vision</span><h3>End-to-End Automated Multimedia Ad Clustering System</h3><p><strong>Tech Used:</strong> Agglomerative Clustering | PCA | ResNet | Color vector (Innovative Feature for color palette) </p><details><summary>Full description</summary><p>
     I developed a <strong>full end-to-end system</strong> for processing single-image ads and short videos, combining keyframe extraction, histogram-based similarity, Milvus vector database clustering, and AI-driven visual verification. 
     The system uses a modular Python code design and a <strong>Flask API</strong> to query a fine-tuned Qwen model for high-precision verification.
   </p>
-
-  <h3>Pipeline Overview</h3>
-  <ul>
-    <li><strong>Video & Image Ingestion:</strong> Efficiently reads new multimedia content and prepares it for analysis.</li>
-    <li><strong>Keyframe Extraction & Noise Handling:</strong> Generates soft histograms, detects duplicates, merges noisy segments, and extracts representative frames.</li>
-    <li><strong>Database Storage & Foldering:</strong> Stores keyframes, histograms, and metadata in PostgreSQL and organizes files in structured folders.</li>
-    <li><strong>Feature Vector Generation:</strong> Converts keyframes into dhash vectors for fast similarity search in Milvus.</li>
-    <li><strong>Milvus-Based Clustering:</strong> Assigns cluster IDs using nearest-neighbor search; dynamically reuses or creates new clusters.</li>
-    <li><strong>Qwen Verification:</strong> Uses Flask API serving a fine-tuned Qwen model to confirm visual similarity before final assignment.</li>
-    <li><strong>Final Cluster Assignment & Update:</strong> Updates database cluster IDs and moves content to organized folders.</li>
-  </ul>
-
-  <h3>Technical Highlights</h3>
-  <ul>
-    <li>Modular Python code structure for ingestion, preprocessing, clustering, and verification.</li>
-    <li>AI verification via fine-tuned Qwen model served through Flask API.</li>
-    <li>Milvus vector search with L2 distance for scalable clustering.</li>
-    <li>Noise handling and edge case management for overlapping or partial videos.</li>
-    <li>Transactional PostgreSQL database integration for reliability.</li>
-    <li>Parallel and scalable pipeline supporting real-time multimedia ingestion.</li>
-  </ul>
-
-  <h3>Impact & Use Case</h3>
-  <ul>
-    <li>Automates clustering and organization of single-image ads and short videos.</li>
-    <li>Detects near-duplicate content with high precision using combined vector and AI verification.</li>
-    <li>Maintains hierarchical cluster structure for analytics and reporting.</li>
-    <li>Handles noisy or partial input and merges frames intelligently.</li>
-    <li>Scalable and modular system ready for large-scale deployments.</li>
-  </ul>
-  <p style="font-size:0.9em; color:gray; margin-top:15px;">
-    <em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
+<h3>Pipeline Overview</h3>
+<ul>
+<li><strong>Video &amp; Image Ingestion:</strong> Efficiently reads new multimedia content and prepares it for analysis.</li>
+<li><strong>Keyframe Extraction &amp; Noise Handling:</strong> Generates soft histograms, detects duplicates, merges noisy segments, and extracts representative frames.</li>
+<li><strong>Database Storage &amp; Foldering:</strong> Stores keyframes, histograms, and metadata in PostgreSQL and organizes files in structured folders.</li>
+<li><strong>Feature Vector Generation:</strong> Converts keyframes into dhash vectors for fast similarity search in Milvus.</li>
+<li><strong>Milvus-Based Clustering:</strong> Assigns cluster IDs using nearest-neighbor search; dynamically reuses or creates new clusters.</li>
+<li><strong>Qwen Verification:</strong> Uses Flask API serving a fine-tuned Qwen model to confirm visual similarity before final assignment.</li>
+<li><strong>Final Cluster Assignment &amp; Update:</strong> Updates database cluster IDs and moves content to organized folders.</li>
+</ul>
+<h3>Technical Highlights</h3>
+<ul>
+<li>Modular Python code structure for ingestion, preprocessing, clustering, and verification.</li>
+<li>AI verification via fine-tuned Qwen model served through Flask API.</li>
+<li>Milvus vector search with L2 distance for scalable clustering.</li>
+<li>Noise handling and edge case management for overlapping or partial videos.</li>
+<li>Transactional PostgreSQL database integration for reliability.</li>
+<li>Parallel and scalable pipeline supporting real-time multimedia ingestion.</li>
+</ul>
+<h3>Impact &amp; Use Case</h3>
+<ul>
+<li>Automates clustering and organization of single-image ads and short videos.</li>
+<li>Detects near-duplicate content with high precision using combined vector and AI verification.</li>
+<li>Maintains hierarchical cluster structure for analytics and reporting.</li>
+<li>Handles noisy or partial input and merges frames intelligently.</li>
+<li>Scalable and modular system ready for large-scale deployments.</li>
+</ul>
+<p style="font-size:0.9em; color:gray; margin-top:15px;">
+<em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
     All diagrams, descriptions, and technical highlights reflect my contributions.</em>
-  </p>
-</section> 
-
-  
-  <section id ="project3-details">
- 
-
-  <h2>Automated Video Keyframe Extraction and Multimodal Tizer Categorization</h2>
-  <img loading="lazy" decoding="async" width="1600" height="900" src="image/teazer.webp" alt="Automated Video Keyframe Workflow" style="width:100%; max-width:900px; margin-bottom:20px;">
-  <p>
+</p></details></div></article><article class="project" data-cat="cv" id="project3-details"><a href="#project3-details"><img alt="Automated Video Keyframe Workflow" decoding="async" height="900" loading="lazy" src="image/teazer.webp" style="width:100%; max-width:900px; margin-bottom:20px;" width="1600"/></a><div class="pad"><span class="badge talk">Computer vision</span><h3>Automated Video Keyframe Extraction and Multimodal Tizer Categorization</h3><p><strong>Tech Used:</strong> FFmpeg |  multiprocessing | SQLAlchemy(ORM) | PostgreSQL | Soft histogram smoothing | Bhattacharyya distance | entropy calculation </p><details><summary>Full description</summary><p>
     I developed a high-performance system for automated video analysis and categorization, designed to extract, process, 
     and match video keyframes for large-scale advertising assets, known internally as <strong>tizers</strong>. 
     The project transforms raw video streams into structured datasets of keyframes, histograms, and semantic categories 
     for analytics, duplicate detection, and recommendation systems.
   </p>
-
-  <h3>Pipeline Overview</h3>
-  <ul>
-    <li><strong>Keyframe Extraction:</strong> Reads video frames using OpenCV or FFmpeg, generates soft-normalized grayscale histograms, compares frames with Bhattacharyya distance, and selects keyframes.</li>
-    <li><strong>Representative Frame Identification:</strong> Finds frames with maximum representative length and highest entropy; supports dual max-frame detection for multiple key segments.</li>
-    <li><strong>Histogram-Based Matching:</strong> Compares keyframes against previously processed tizers to detect duplicates or near-duplicates using histogram similarity metrics.</li>
-    <li><strong>Category Assignment:</strong> Assigns videos to predefined or generated categories using entropy and histogram heuristics; groups related tizers under a “mother tizer.”</li>
-    <li><strong>Database Integration:</strong> Stores keyframes and metadata in PostgreSQL tables (Tbl_TizerHistogram3, Tbl_MatchHist, Tbl_Unique) using SQLAlchemy with batch and transactional operations; supports multiprocessing for parallel processing.</li>
-  </ul>
-
-  <h3>Technical Highlights</h3>
-  <ul>
-    <li>Multimodal Video Processing with representative frames and soft histograms.</li>
-    <li>Duplicate Detection & Matching using histogram comparison and Bhattacharyya distance.</li>
-    <li>Category Mapping & Mother Tizer Assignment for hierarchical organization.</li>
-    <li>Parallel & Scalable Processing via Python multiprocessing.</li>
-    <li>Database-Centric Design with PostgreSQL transactional safety and batch updates.</li>
-    <li>Robust Frame Representation including frame number, start time, length, normalized histogram, and entropy.</li>
-    <li>FFmpeg & OpenCV integration for multi-format and high-resolution video processing.</li>
-  </ul>
-
-  <h3>Impact & Use Case</h3>
-  <ul>
-    <li>Automates creation of structured keyframe datasets from hundreds of hours of video content.</li>
-    <li>Enables robust duplicate detection, similarity ranking, and content categorization.</li>
-    <li>Supports hierarchical content mapping for analytics, reporting, and recommendations.</li>
-    <li>Handles large-scale operations with fault-tolerant parallel processing and transactional database safety.</li>
-  </ul>
-
-  <h3>Technologies Used</h3>
-  <ul>
-    <li><strong>Programming & Libraries:</strong> Python, OpenCV, NumPy, PIL, SciPy, subprocess</li>
-    <li><strong>Database & ORM:</strong> PostgreSQL, SQLAlchemy</li>
-    <li><strong>Video Tools:</strong> FFmpeg, ffprobe</li>
-    <li><strong>Parallelism & Performance:</strong> Python multiprocessing, concurrent frame processing</li>
-    <li><strong>Algorithms & Metrics:</strong> Soft histogram smoothing, Bhattacharyya distance, entropy calculation, frame-to-frame similarity</li>
-  </ul>
-  <p style="font-size:0.9em; color:gray; margin-top:15px;">
-    <em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
+<h3>Pipeline Overview</h3>
+<ul>
+<li><strong>Keyframe Extraction:</strong> Reads video frames using OpenCV or FFmpeg, generates soft-normalized grayscale histograms, compares frames with Bhattacharyya distance, and selects keyframes.</li>
+<li><strong>Representative Frame Identification:</strong> Finds frames with maximum representative length and highest entropy; supports dual max-frame detection for multiple key segments.</li>
+<li><strong>Histogram-Based Matching:</strong> Compares keyframes against previously processed tizers to detect duplicates or near-duplicates using histogram similarity metrics.</li>
+<li><strong>Category Assignment:</strong> Assigns videos to predefined or generated categories using entropy and histogram heuristics; groups related tizers under a “mother tizer.”</li>
+<li><strong>Database Integration:</strong> Stores keyframes and metadata in PostgreSQL tables (Tbl_TizerHistogram3, Tbl_MatchHist, Tbl_Unique) using SQLAlchemy with batch and transactional operations; supports multiprocessing for parallel processing.</li>
+</ul>
+<h3>Technical Highlights</h3>
+<ul>
+<li>Multimodal Video Processing with representative frames and soft histograms.</li>
+<li>Duplicate Detection &amp; Matching using histogram comparison and Bhattacharyya distance.</li>
+<li>Category Mapping &amp; Mother Tizer Assignment for hierarchical organization.</li>
+<li>Parallel &amp; Scalable Processing via Python multiprocessing.</li>
+<li>Database-Centric Design with PostgreSQL transactional safety and batch updates.</li>
+<li>Robust Frame Representation including frame number, start time, length, normalized histogram, and entropy.</li>
+<li>FFmpeg &amp; OpenCV integration for multi-format and high-resolution video processing.</li>
+</ul>
+<h3>Impact &amp; Use Case</h3>
+<ul>
+<li>Automates creation of structured keyframe datasets from hundreds of hours of video content.</li>
+<li>Enables robust duplicate detection, similarity ranking, and content categorization.</li>
+<li>Supports hierarchical content mapping for analytics, reporting, and recommendations.</li>
+<li>Handles large-scale operations with fault-tolerant parallel processing and transactional database safety.</li>
+</ul>
+<h3>Technologies Used</h3>
+<ul>
+<li><strong>Programming &amp; Libraries:</strong> Python, OpenCV, NumPy, PIL, SciPy, subprocess</li>
+<li><strong>Database &amp; ORM:</strong> PostgreSQL, SQLAlchemy</li>
+<li><strong>Video Tools:</strong> FFmpeg, ffprobe</li>
+<li><strong>Parallelism &amp; Performance:</strong> Python multiprocessing, concurrent frame processing</li>
+<li><strong>Algorithms &amp; Metrics:</strong> Soft histogram smoothing, Bhattacharyya distance, entropy calculation, frame-to-frame similarity</li>
+</ul>
+<p style="font-size:0.9em; color:gray; margin-top:15px;">
+<em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
     All diagrams, descriptions, and technical highlights reflect my contributions.</em>
-  </p>
-</section>
-
-  
-
-  <section id ="project2-details" >
- 
-  <h2>Fine-Tuning Qwen2.5-VL for Multimodal Image Similarity Reasoning</h2>
-  <img loading="lazy" decoding="async" width="1600" height="900" src="image/finetune.webp" alt="Qwen2.5-VL fine-tuning workflow" style="width:100%; max-width:900px; margin-bottom:20px;">
-
-  <p>
+</p></details></div></article><article class="project" data-cat="llm" id="project2-details"><a href="#project2-details"><img alt="Qwen2.5-VL fine-tuning workflow" decoding="async" height="900" loading="lazy" src="image/finetune.webp" style="width:100%; max-width:900px; margin-bottom:20px;" width="1600"/></a><div class="pad"><span class="badge talk">LLM & agents</span><h3>Fine-Tuning Qwen2.5-VL for Multimodal Image Similarity Reasoning</h3><p>Two-Image Multimodal Training | Label Correction Logic</p>
+<p><strong>Tech Used:</strong> Qwen2.5-VL, Hugging Face Transformers, PEFT, LoRA </p><details><summary>Full description</summary><p>
     I built a full supervised fine-tuning pipeline for <strong>Qwen2.5-VL</strong>, an open-source multimodal vision-language model, 
     to improve its performance on <strong>image-pair reasoning tasks</strong>. The model is trained to analyze two images simultaneously 
     and answer whether they are visually or semantically the same using a controlled <strong>Yes/No</strong> response.
   </p>
-
-  <p>
+<p>
     This project focuses on adapting a large vision-language foundation model for a specialized real-world task: binary visual similarity judgment. 
     I designed the system to process paired image inputs, apply Qwen’s multimodal chat formatting, correct noisy labels, 
     and train the model using efficient fine-tuning techniques.
   </p>
-
-  <p>
+<p>
     To make fine-tuning practical and scalable, I used <strong>LoRA adapters</strong> with <strong>4-bit quantization</strong>, 
     allowing the model to be adapted efficiently without updating all base model parameters. 
     I also implemented a custom weighted loss function to emphasize difficult or incorrectly answered examples, 
     helping the model learn from its previous mistakes while preserving correct behavior on reliable samples.
   </p>
-
-  <h3>Key Features</h3>
-  <ul>
-    <li><strong>Two-Image Multimodal Training:</strong> Model receives two images in the same prompt and learns to compare them directly.</li>
-    <li><strong>Custom Dataset Pipeline:</strong> Reads JSONL examples, validates image-pair structure, loads images, cleans prompts, prepares multimodal tensors, and masks labels.</li>
-    <li><strong>Label Correction Logic:</strong> Automatically flips Yes/No answers for incorrect examples to provide corrected supervision.</li>
-    <li><strong>Weighted Loss for Hard Examples:</strong> Emphasizes incorrect examples to help the model learn from mistakes.</li>
-    <li><strong>Efficient Fine-Tuning:</strong> Uses LoRA and 4-bit quantization to reduce GPU memory usage and adapt efficiently.</li>
-    <li><strong>Baseline and Post-Training Evaluation:</strong> Measures generation accuracy before and after fine-tuning for measurable improvements.</li>
-    <li><strong>Diagnostic Evaluation Modes:</strong> Separately measures correction of wrong examples and preservation of correct answers.</li>
-    <li><strong>Inference and Batch Prediction:</strong> Supports single image-pair prediction and batch prediction from CSV/JSONL files.</li>
-  </ul>
-
-  <h3>Technologies Used</h3>
-  <ul>
-    <li>Models and AI Frameworks: Qwen2.5-VL, Hugging Face Transformers, PEFT, LoRA, BitsAndBytes</li>
-    <li>Deep Learning: PyTorch, causal language modeling, custom loss functions, gradient accumulation</li>
-    <li>Multimodal Processing: PIL, Qwen VL utilities, two-image prompt construction</li>
-    <li>Training Optimization: 4-bit quantization, NF4, paged AdamW 8-bit, cosine scheduler, early stopping</li>
-    <li>Evaluation: validation accuracy, label-specific diagnostics, deterministic generation, Yes/No constrained decoding</li>
-    <li>Data Formats: JSONL, CSV, image-pair datasets</li>
-  </ul>
-  <p style="font-size:0.9em; color:gray; margin-top:15px;">
-    <em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
+<h3>Key Features</h3>
+<ul>
+<li><strong>Two-Image Multimodal Training:</strong> Model receives two images in the same prompt and learns to compare them directly.</li>
+<li><strong>Custom Dataset Pipeline:</strong> Reads JSONL examples, validates image-pair structure, loads images, cleans prompts, prepares multimodal tensors, and masks labels.</li>
+<li><strong>Label Correction Logic:</strong> Automatically flips Yes/No answers for incorrect examples to provide corrected supervision.</li>
+<li><strong>Weighted Loss for Hard Examples:</strong> Emphasizes incorrect examples to help the model learn from mistakes.</li>
+<li><strong>Efficient Fine-Tuning:</strong> Uses LoRA and 4-bit quantization to reduce GPU memory usage and adapt efficiently.</li>
+<li><strong>Baseline and Post-Training Evaluation:</strong> Measures generation accuracy before and after fine-tuning for measurable improvements.</li>
+<li><strong>Diagnostic Evaluation Modes:</strong> Separately measures correction of wrong examples and preservation of correct answers.</li>
+<li><strong>Inference and Batch Prediction:</strong> Supports single image-pair prediction and batch prediction from CSV/JSONL files.</li>
+</ul>
+<h3>Technologies Used</h3>
+<ul>
+<li>Models and AI Frameworks: Qwen2.5-VL, Hugging Face Transformers, PEFT, LoRA, BitsAndBytes</li>
+<li>Deep Learning: PyTorch, causal language modeling, custom loss functions, gradient accumulation</li>
+<li>Multimodal Processing: PIL, Qwen VL utilities, two-image prompt construction</li>
+<li>Training Optimization: 4-bit quantization, NF4, paged AdamW 8-bit, cosine scheduler, early stopping</li>
+<li>Evaluation: validation accuracy, label-specific diagnostics, deterministic generation, Yes/No constrained decoding</li>
+<li>Data Formats: JSONL, CSV, image-pair datasets</li>
+</ul>
+<p style="font-size:0.9em; color:gray; margin-top:15px;">
+<em>Note: Source code is confidential and cannot be publicly shared due to company agreements. 
     All diagrams, descriptions, and technical highlights reflect my contributions.</em>
-  </p>
-</section>
-  
-<section id="project1-details">
-  
-  <h2>Data Analysis and Customer Segmentation for E-commerce</h2>
-  <img loading="lazy" decoding="async" width="1600" height="900" src="image/project1.webp" alt="E-commerce analysis and customer segmentation" style="width:100%; max-width:900px; margin-bottom:20px;">
-
-  <h3>Project Overview</h3>
-  <p>
+</p></details></div></article><article class="project" data-cat="ds" id="project1-details"><a href="#project1-details"><img alt="E-commerce analysis and customer segmentation" decoding="async" height="900" loading="lazy" src="image/project1.webp" style="width:100%; max-width:900px; margin-bottom:20px;" width="1600"/></a><div class="pad"><span class="badge talk">Data science</span><h3>Data Analysis and Customer Segmentation for E-commerce</h3><p>Click image to view full project details.</p>
+<p><strong>Tech Used:</strong> Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, SciPy</p>
+<a href="https://github.com/samildk/Exploratory-Data-Analysis-of-Online-Retail">View on GitHub</a><details><summary>Full description</summary><h3>Project Overview</h3>
+<p>
     This project is a comprehensive analysis of e-commerce transaction data, focusing on user behavior, product interactions, and customer segmentation. It was part of my collaboration with DigiNext to analyze large datasets and derive actionable insights for improving customer engagement, sales strategies, and product recommendations.
   </p>
-
-  
-
-  <h3>Data Cleaning and Preparation</h3>
-  <p><strong>Objective:</strong> Clean and preprocess raw transaction data.</p>
-  <p><strong>Steps:</strong></p>
-  <ul>
-    <li>Handled missing and duplicate data.</li>
-    <li>Removed negative values in transaction quantity and ensured consistency.</li>
-    <li>Converted timestamps to appropriate formats for easier analysis.</li>
-  </ul>
-
-  <h3>Feature Engineering</h3>
-  <p><strong>Objective:</strong> Extract meaningful features from transaction data.</p>
-  <p><strong>Key Features:</strong></p>
-  <ul>
-    <li>Extracted time features from the InvoiceDate column, such as hour, day of week, day of month, and week.</li>
-    <li>Calculated the event score based on event types like purchase, view, and cart.</li>
-  </ul>
-
-  <h3>Exploratory Data Analysis (EDA)</h3>
-  <p><strong>Objective:</strong> Gain a deeper understanding of the data and identify key trends.</p>
-  <p><strong>Findings:</strong></p>
-  <ul>
-    <li><strong>Customer Purchase Trends:</strong> Analyzed the number of transactions and revenue trends by day, week, and month using bar plots and time-series analysis.</li>
-    <li><strong>Product Insights:</strong> Visualized product popularity by category, price distribution, and customer interest.</li>
-    <li><strong>Customer Segmentation:</strong> Grouped customers based on their total purchase amount and quantity using K-Means clustering, identifying four distinct clusters.</li>
-  </ul>
-
-  <h3>Statistical Analysis & A/B Testing</h3>
-  <p><strong>Objective:</strong> Test hypotheses related to group performance (Group A vs. Group B).</p>
-  <p><strong>Hypothesis:</strong> Investigated whether there is a significant difference in the average purchase amounts between two groups of users.</p>
-  <p><strong>Method:</strong> Conducted a t-test to compare the means of the two groups, with results showing no significant difference in the average purchase amount.</p>
-
-  <h3>Customer Segmentation</h3>
-  <p><strong>Objective:</strong> Cluster customers based on their purchasing behavior to identify high-value customers.</p>
-  <p><strong>Method:</strong> Used K-Means clustering to segment customers into four clusters based on total purchase amounts and quantities purchased.</p>
-  <p><strong>Outcome:</strong> Identified clusters with very high purchase amounts (Cluster 2) and clusters with smaller, less frequent purchases (Cluster 0).</p>
-
-  <h2>Key Insights & Impact</h2>
-  <ul>
-    <li><strong>Customer Behavior:</strong> The analysis revealed clear differences in purchase behavior across users. High-value customers were identified, with their purchasing patterns being leveraged for targeted marketing.</li>
-    <li><strong>Revenue Growth Opportunities:</strong> By segmenting customers, I helped identify strategies to boost conversions and target high-value customers more effectively.</li>
-    <li><strong>Improved Product Recommendations:</strong> Insights from customer interactions with products enabled more targeted product recommendations, increasing user engagement.</li>
-    <li><strong>Efficient Resource Allocation:</strong> Understanding time-of-day trends allowed the business to optimize staffing, promotions, and inventory management.</li>
-  </ul>
-
-  
-    <h3>Technologies Used</h3>
-    <p>Python (Pandas, NumPy, Matplotlib, Seaborn)</p>
-    <p>Data Cleaning & Transformation: Pandas, NumPy</p>
-    <p>Statistical Analysis: T-test (SciPy)</p>
-    <p>Clustering: K-Means (Scikit-learn)</p>
-    <p>Visualization: Matplotlib, Seaborn</p>
-
-
-
-    <h3>Links to the Project</h3>
-    <a href="https://github.com/samildk/Exploratory-Data-Analysis-of-Online-Retail" class="w3-button w3-dark-grey">GitHub Repository</a>
-
-</section>
-
-
-  
-
+<h3>Data Cleaning and Preparation</h3>
+<p><strong>Objective:</strong> Clean and preprocess raw transaction data.</p>
+<p><strong>Steps:</strong></p>
+<ul>
+<li>Handled missing and duplicate data.</li>
+<li>Removed negative values in transaction quantity and ensured consistency.</li>
+<li>Converted timestamps to appropriate formats for easier analysis.</li>
+</ul>
+<h3>Feature Engineering</h3>
+<p><strong>Objective:</strong> Extract meaningful features from transaction data.</p>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li>Extracted time features from the InvoiceDate column, such as hour, day of week, day of month, and week.</li>
+<li>Calculated the event score based on event types like purchase, view, and cart.</li>
+</ul>
+<h3>Exploratory Data Analysis (EDA)</h3>
+<p><strong>Objective:</strong> Gain a deeper understanding of the data and identify key trends.</p>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>Customer Purchase Trends:</strong> Analyzed the number of transactions and revenue trends by day, week, and month using bar plots and time-series analysis.</li>
+<li><strong>Product Insights:</strong> Visualized product popularity by category, price distribution, and customer interest.</li>
+<li><strong>Customer Segmentation:</strong> Grouped customers based on their total purchase amount and quantity using K-Means clustering, identifying four distinct clusters.</li>
+</ul>
+<h3>Statistical Analysis &amp; A/B Testing</h3>
+<p><strong>Objective:</strong> Test hypotheses related to group performance (Group A vs. Group B).</p>
+<p><strong>Hypothesis:</strong> Investigated whether there is a significant difference in the average purchase amounts between two groups of users.</p>
+<p><strong>Method:</strong> Conducted a t-test to compare the means of the two groups, with results showing no significant difference in the average purchase amount.</p>
+<h3>Customer Segmentation</h3>
+<p><strong>Objective:</strong> Cluster customers based on their purchasing behavior to identify high-value customers.</p>
+<p><strong>Method:</strong> Used K-Means clustering to segment customers into four clusters based on total purchase amounts and quantities purchased.</p>
+<p><strong>Outcome:</strong> Identified clusters with very high purchase amounts (Cluster 2) and clusters with smaller, less frequent purchases (Cluster 0).</p>
+<h2>Key Insights &amp; Impact</h2>
+<ul>
+<li><strong>Customer Behavior:</strong> The analysis revealed clear differences in purchase behavior across users. High-value customers were identified, with their purchasing patterns being leveraged for targeted marketing.</li>
+<li><strong>Revenue Growth Opportunities:</strong> By segmenting customers, I helped identify strategies to boost conversions and target high-value customers more effectively.</li>
+<li><strong>Improved Product Recommendations:</strong> Insights from customer interactions with products enabled more targeted product recommendations, increasing user engagement.</li>
+<li><strong>Efficient Resource Allocation:</strong> Understanding time-of-day trends allowed the business to optimize staffing, promotions, and inventory management.</li>
+</ul>
+<h3>Technologies Used</h3>
+<p>Python (Pandas, NumPy, Matplotlib, Seaborn)</p>
+<p>Data Cleaning &amp; Transformation: Pandas, NumPy</p>
+<p>Statistical Analysis: T-test (SciPy)</p>
+<p>Clustering: K-Means (Scikit-learn)</p>
+<p>Visualization: Matplotlib, Seaborn</p>
+<h3>Links to the Project</h3>
+<a class="w3-button w3-dark-grey" href="https://github.com/samildk/Exploratory-Data-Analysis-of-Online-Retail">GitHub Repository</a></details></div></article></div>
+<section><h2>Code on GitHub</h2><div class="grid three"><a class="card" href="https://github.com/samildk/cmb-autoencoder">CMB autoencoder &rarr;</a><a class="card" href="https://github.com/samildk/Persistent-Homology-of-Cosmic-Web">Persistent Homology of the Cosmic Web &rarr;</a><a class="card" href="https://github.com/samildk/A-B-Test-on-e-commerce-data">A/B test on e-commerce data &rarr;</a><a class="card" href="https://github.com/samildk/Exploratory-Data-Analysis-of-Online-Retail">Exploratory data analysis of online retail &rarr;</a><a class="card" href="https://github.com/samildk/Recommendation-System-For-e-commerce-data">Recommendation system for e-commerce data &rarr;</a><a class="card" href="https://github.com/samildk/Calculator_TK">Tkinter calculator &rarr;</a><a class="card" href="https://github.com/samildk/StarWars-Game">Star Wars game &rarr;</a></div></section><section>
+<h2>Get in Touch</h2>
+<p>If you want to discuss any of my projects or collaborate, feel free to reach out!</p>
+<a class="w3-button w3-grey" href="mailto:samiraaslani1998@gmail.com">Contact Me</a>
+<br/>
+<a class="w3-button w3-grey" href="https://github.com/samildk">View More on GitHub</a>
+</section></main>
+<footer class="site-foot"><p><a href="mailto:samiraaslani1998@gmail.com">Email Me</a> · <a href="https://github.com/samildk">GitHub</a> · <a href="https://www.linkedin.com/in/samira-aslani/">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Samira-Aslani-4?ev=hdr_xprf">ResearchGate</a> · <a href="http://last.fm/user/artmisamildk/">Last.fm</a></p></footer>
 <script>
-function myFunction() {
-  var x = document.getElementById("navDemo");
-  if (x.className.indexOf("w3-show") == -1) {
-    x.className += " w3-show";
-  } else {
-    x.className = x.className.replace(" w3-show", "");
-  }
-}
-</script>
-
-  
-
-<section>
-  <h2>Get in Touch</h2>
-  <p>If you want to discuss any of my projects or collaborate, feel free to reach out!</p>
-  <a href="mailto:samiraaslani1998@gmail.com" class="w3-button w3-grey">Contact Me</a>
-  <br>
-  <a href="https://github.com/samildk" class="w3-button w3-grey">View More on GitHub</a>
-</section> 
-
-  
-
-</body>
-</html>
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
+document.querySelectorAll('.project').forEach(p=>p.hidden=b.dataset.f!=='all'&&p.dataset.cat!==b.dataset.f)});
+function openHash(){const p=location.hash&&document.getElementById(location.hash.slice(1));if(p){const d=p.querySelector('details');if(d)d.open=true;p.scrollIntoView()}}
+addEventListener('hashchange',openHash);openHash();
+</script></body></html>
