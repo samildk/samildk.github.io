@@ -1,0 +1,28 @@
+name: Update "Right now" row
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/update_now.py, .github/workflows/now.yml]
+permissions:
+  contents: write
+  pages: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_now.py
+      - name: Save and publish if something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/now.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Right now row"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

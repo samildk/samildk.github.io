@@ -68,3 +68,6 @@ body header.art{background:#fff;text-align:center;padding:24px 16px 8px}
 body header.art img{display:block;width:100%;max-width:960px;margin:8px auto 0}
 .shows figure{margin:0 auto 28px;max-width:900px;text-align:center}.shows img{display:block;width:100%;height:auto;border-radius:12px}
 .shows figcaption{padding:8px;color:var(--soft);font-size:14px}
+.now{max-width:1060px;margin:24px auto 0;padding:0 24px}
+.now .card{display:flex;gap:14px;align-items:center}.now img{width:72px;border-radius:6px}
+.now small,.now strong,.now span{display:block}.now small{color:var(--accent);font-weight:700}.now span{color:var(--soft)}
