@@ -1,9 +1,8 @@
-"""Collect the latest book and film into data/now.json (run daily by GitHub Actions)."""
+"""Collect the latest film into data/now.json (run daily by GitHub Actions)."""
 import json, pathlib, re, urllib.request
 import xml.etree.ElementTree as ET
 
 LETTERBOXD_USER = "samiraslani"
-GOODREADS_ID = "68239657"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "data" / "now.json"
 
 
@@ -28,23 +27,13 @@ def film():
                 "link": text(i, "link"), "image": img.group(1) if img else ""}
 
 
-def book():
-    for shelf, label in (("currently-reading", "Reading now"), ("read", "Last book read")):
-        url = f"https://www.goodreads.com/review/list_rss/{GOODREADS_ID}?shelf={shelf}&sort=date_updated"
-        i = ET.fromstring(fetch(url)).find(".//item")
-        if i is not None:
-            return {"label": label, "title": text(i, "title"), "by": text(i, "author_name"),
-                    "link": f"https://www.goodreads.com/book/show/{text(i, 'book_id')}",
-                    "image": text(i, "book_large_image_url") or text(i, "book_image_url")}
-
-
 def main():
     try:
         data = json.loads(OUT.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         data = {}
     failed = []
-    for name, get in (("book", book), ("film", film)):
+    for name, get in (("film", film),):
         try:
             result = get()
             if result:

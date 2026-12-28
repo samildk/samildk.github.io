@@ -1,7 +1,7 @@
 fetch('data/now.json', {cache: 'no-cache'}).then(r => r.json()).then(data => {
   const box = document.querySelector('#now .grid');
   const el = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e; };
-  ['book', 'film', 'playing'].forEach(k => {
+  ['film', 'playing'].forEach(k => {
     const d = data[k];
     if (!d) return;
     const a = el('a', 'card');
@@ -12,5 +12,5 @@ fetch('data/now.json', {cache: 'no-cache'}).then(r => r.json()).then(data => {
     a.append(t);
     box.append(a);
   });
-  document.getElementById('now').hidden = !box.children.length;
+  document.getElementById('now').hidden = false;
 }).catch(() => {});
