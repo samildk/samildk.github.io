@@ -3,7 +3,7 @@
 Only the account in TELEGRAM_OWNER_ID can change anything.
 This repository is public, so nothing from a message is ever printed to the log.
 """
-import datetime, html, io, json, os, pathlib, re, subprocess, urllib.parse, urllib.request
+import datetime, html, io, json, os, pathlib, re, subprocess, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
@@ -32,13 +32,26 @@ class Problem(Exception):
 
 def api(method, **params):
     data = urllib.parse.urlencode(params).encode()
-    with urllib.request.urlopen(f"https://api.telegram.org/bot{TOKEN}/{method}", data, timeout=60) as r:
+    with fetch(f"https://api.telegram.org/bot{TOKEN}/{method}", data) as r:
         return json.load(r)["result"]
+
+
+def fetch(url, data=None):
+    """Open a URL, trying again if the connection drops."""
+    for attempt in range(4):
+        try:
+            return urllib.request.urlopen(url, data, timeout=120)
+        except urllib.error.HTTPError:
+            raise  # Telegram answered, so asking again won't help
+        except OSError:
+            if attempt == 3:
+                raise
+            time.sleep(5 * (attempt + 1))
 
 
 def download(file_id):
     path = api("getFile", file_id=file_id)["file_path"]
-    with urllib.request.urlopen(f"https://api.telegram.org/file/bot{TOKEN}/{path}", timeout=120) as r:
+    with fetch(f"https://api.telegram.org/file/bot{TOKEN}/{path}") as r:
         return r.read()
 
 
